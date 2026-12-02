@@ -35,7 +35,6 @@ NumPy · SciPy · Astropy · Pandas · Matplotlib · nested sampling & MCMC · c
 | Repo | What it is |
 |---|---|
 | [**ForMoSA**](https://github.com/exoAtmospheres/ForMoSA) | *FORward MOdeling tool for Spectral Analysis.* The Python code I contributed to (debugging, testing and a lot of `git`) and used for my atmospheric retrievals. |
-| [**MICADO_LSS_ForMoSA**](https://github.com/pabloreque/MICADO_LSS_ForMoSA) | Python scripts to plot my ForMoSA results. The plots for the paper are coming soon! 📊 |
 | [**RAD-2026**](https://github.com/FeatAstro/RAD-2026) | My project for the M2 Radiative Transfer course, on spectral line diagnostics. *(in progress 🚧)* |
 | [**HPC**](https://github.com/pabloreque/HPC) | A particle-in-cell (PIC) code for my High Performance Computing course. *(in progress 🚧)* |
 
